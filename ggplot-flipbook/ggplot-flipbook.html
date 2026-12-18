@@ -4,8 +4,8 @@
     <title>ggplot flipbook</title>
     <meta charset="utf-8" />
     <meta name="author" content="Andy Grogan-Kaylor" />
-    <meta name="date" content="2024-07-28" />
-    <script src="libs/header-attrs-2.25/header-attrs.js"></script>
+    <meta name="date" content="2026-12-18" />
+    <script src="libs/header-attrs-2.31/header-attrs.js"></script>
     <link href="libs/remark-css-0.0.1/default.css" rel="stylesheet" />
     <link href="libs/remark-css-0.0.1/hygge.css" rel="stylesheet" />
     <link href="libs/remark-css-0.0.1/ninjutsu.css" rel="stylesheet" />
@@ -34,7 +34,7 @@ class: center, middle, inverse, title-slide
 ### Andy Grogan-Kaylor
 ]
 .date[
-### 2024-07-28
+### 2026-12-18
 ]
 
 ---
@@ -75,7 +75,7 @@ body {
 * Press *o* for *panel overview*.
 * This presentation plays a *tone* when each new item appears. Turn the volume down if you find these tones annoying.
 
-Based upon [2 Page ggplot](https://agrogan1.github.io/R/two-page-ggplot2/two-page-ggplot2.pdf)
+Based upon [A short guide to ggplot](https://agrogan1.github.io/R/short-guide-ggplot/short-guide-ggplot.html)
 
 ---
 class: animated, slideInRight
@@ -84,7 +84,13 @@ class: animated, slideInRight
 There are 3 essential elements to any ggplot call:
 
 1. An *aesthetic* that tells ggplot which variables are being mapped to the *x axis*, *y axis*, (and often other attributes of the graph, such as the *color fill*).  Intuitively, the aesthetic can be thought of as **what you are graphing**.
+
+--
+
 2. A *geom* or *geometry* that tells ggplot about the basic structure of the graph.  Intuitively, the geom can be thought of as **how you are graphing it**.
+
+--
+
 3. Other options, such as a *graph title*, *axis labels* and *overall theme* for the graph.
 
 ---
@@ -102,7 +108,7 @@ count: false
 
 .panel1-graph0-auto[
 
-```r
+``` r
 *library(ggplot2)  # beautiful graphs
 ```
 ]
@@ -117,7 +123,7 @@ count: false
 
 .panel1-graph0-auto[
 
-```r
+``` r
 library(ggplot2)  # beautiful graphs
 
 *library(ggthemes)  # nice themes
@@ -134,7 +140,7 @@ count: false
 
 .panel1-graph0-auto[
 
-```r
+``` r
 library(ggplot2)  # beautiful graphs
 
 library(ggthemes)  # nice themes
@@ -190,14 +196,14 @@ count: false
 
 .panel1-graph1-auto[
 
-```r
+``` r
 *ggplot(mydata,  # data
 *      aes(x = outcome))   # variable
 ```
 ]
  
 .panel2-graph1-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -206,7 +212,7 @@ count: false
 
 .panel1-graph1-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
 * geom_histogram()
@@ -214,7 +220,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -223,7 +229,7 @@ count: false
 
 .panel1-graph1-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
   geom_histogram()
@@ -231,7 +237,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_03_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1_auto_03_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -279,7 +285,7 @@ count: false
 
 .panel1-graph1colorful-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
   geom_histogram(
@@ -288,7 +294,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1colorful-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1colorful_non_seq_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1colorful_non_seq_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -297,7 +303,7 @@ count: false
 
 .panel1-graph1colorful-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
   geom_histogram(
@@ -307,7 +313,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1colorful-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1colorful_non_seq_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1colorful_non_seq_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -355,7 +361,7 @@ count: false
 
 .panel1-graph1A-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
   geom_density(
@@ -364,7 +370,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1A-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1A_non_seq_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1A_non_seq_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -373,7 +379,7 @@ count: false
 
 .panel1-graph1A-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = outcome)) +  # variable
   geom_density(
@@ -383,7 +389,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph1A-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph1A_non_seq_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph1A_non_seq_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -431,7 +437,7 @@ count: false
 
 .panel1-graph2-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(
          x = group,
@@ -441,7 +447,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph2-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph2_non_seq_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph2_non_seq_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -450,7 +456,7 @@ count: false
 
 .panel1-graph2-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(
          x = group,
@@ -461,7 +467,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph2-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph2_non_seq_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph2_non_seq_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -509,7 +515,7 @@ count: false
 
 .panel1-graph3-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(
          x = predictor,  # variables
@@ -520,7 +526,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph3-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph3_non_seq_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph3_non_seq_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -529,7 +535,7 @@ count: false
 
 .panel1-graph3-non_seq[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(
          x = predictor,  # variables
@@ -541,7 +547,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph3-non_seq[
-&lt;img src="ggplot-flipbook_files/figure-html/graph3_non_seq_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph3_non_seq_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -589,7 +595,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 *ggplot(mydata,  # data
 *      aes(x = predictor,  # variables
 *          y = outcome,
@@ -598,7 +604,7 @@ count: false
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_01_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_01_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -607,7 +613,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -617,7 +623,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_02_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_02_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -626,7 +632,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -637,7 +643,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_03_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_03_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -646,7 +652,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -658,7 +664,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_04_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_04_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -667,7 +673,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -680,7 +686,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_05_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_05_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -689,7 +695,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -703,7 +709,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_06_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_06_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -712,7 +718,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -727,7 +733,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_07_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_07_output-1.png" alt="" width="432" /&gt;
 ]
 
 ---
@@ -736,7 +742,7 @@ count: false
 
 .panel1-graph4-auto[
 
-```r
+``` r
 ggplot(mydata,  # data
        aes(x = predictor,  # variables
            y = outcome,
@@ -751,7 +757,7 @@ ggplot(mydata,  # data
 ]
  
 .panel2-graph4-auto[
-&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_08_output-1.png" width="432" /&gt;
+&lt;img src="ggplot-flipbook_files/figure-html/graph4_auto_08_output-1.png" alt="" width="432" /&gt;
 ]
 
 &lt;style&gt;
@@ -802,10 +808,10 @@ Analysis_. Springer-Verlag New York. ISBN:
 <style data-target="print-only">@media screen {.remark-slide-container{display:block;}.remark-slide-scaler{box-shadow:none;}}</style>
 <script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
 <script>var slideshow = remark.create({
-"ratio": "16:10",
-"highlightStyle": "github",
-"highlightLines": true,
-"countIncrementalSlides": false
+  "ratio": "16:10",
+  "highlightStyle": "github",
+  "highlightLines": true,
+  "countIncrementalSlides": false
 });
 if (window.HTMLWidgets) slideshow.on('afterShowSlide', function (slide) {
   window.dispatchEvent(new Event('resize'));
